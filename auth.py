@@ -6,7 +6,7 @@ import os
 import json
 from dotenv import load_dotenv
 load_dotenv()
-from health_app.fitbit_request_client import FitbitRequest, DEFAULT_RETRY_COUNT
+from fitbit_request_client import FitbitRequest, DEFAULT_RETRY_COUNT
 from datetime import datetime
 import utils as ut
 

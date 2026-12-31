@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 from db import PSQLClient
 load_dotenv
 import pandas as pd
-from health_app.fitbit_request_client import FitbitRequest, DEFAULT_RETRY_COUNT
+from fitbit_request_client import FitbitRequest, DEFAULT_RETRY_COUNT
 import utils as ut
 
 class FitbitAPI:
